@@ -3,3 +3,5 @@
 ![Morning Star Web Badge In Game Font Capitalised](badges/morning-star-web-badge-ingame-font-capitalised.gif)
 ![Beta Recobbled Web Badge](badges/brc-speaker-web-badge.png)
 ![Beta Recobbled Animated Web Badge](badges/brc-animated-speaker-web-badge.gif)
+![Beta Recobbled I Love Cobberto Web Badge](badges/brc-i-love-cobberto.png)
+![Beta Recobbled Thanks Cobberto Web Badge](badges/brc-thanks-cobberto.png)
