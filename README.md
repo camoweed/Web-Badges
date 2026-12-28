@@ -1,1 +1,5 @@
 ![Morning Star Web Badge](badges/morning-star-web-badge.gif)
+![Morning Star Web Badge In Game Font](badges/morning-star-web-badge-ingame-font.gif)
+![Morning Star Web Badge In Game Font Capitalised](badges/morning-star-web-badge-ingame-font-capitalised.gif)
+![Beta Recobbled Web Badge](badges/brc-speaker-web-badge.png)
+![Beta Recobbled Animated Web Badge](badges/brc-animated-speaker-web-badge.gif)
